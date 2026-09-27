@@ -1,5 +1,7 @@
 import random
 
+import utils.transport
+import utils.session
 while True:
     player = random.randint(1, 6)
     computer = random.randint(1, 6)
